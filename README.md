@@ -1,3 +1,4 @@
+
 # Taskmatic — Task Management System
 
 Taskmatic is a modern PHP 8+ and MySQL task management system with role-separated **Admin** and **Employee** workspaces. It is built for clean local deployment on XAMPP and includes task tracking, attendance management, reporting, in-app notifications, SMTP email notifications, and OTP-based password recovery.
@@ -184,3 +185,7 @@ Get-ChildItem -Recurse -Filter *.php | Where-Object { $_.FullName -notmatch '\\m
 ## License
 
 Provided for educational and internal project demonstration use. PHPMailer is bundled under its original license in `mail/PHPMailer/LICENSE`.
+
+# Taskmatic-Task-Management-System
+A web-based Task Management System built with PHP, MySQL, HTML, CSS, JavaScript, and Bootstrap. Features include Admin and Employee dashboards, task assignment, attendance tracking, employee management, role-based authentication, email OTP recovery, notifications, and reports.
+
