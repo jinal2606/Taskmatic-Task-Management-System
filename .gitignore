@@ -1,0 +1,39 @@
+# Environment & local secret configs (NEVER commit)
+.env
+.env.*
+!.env.example
+/config/local.php
+*.local.php
+
+# Generated employee credentials & protected runtime storage
+/storage/*
+!/storage/.gitkeep
+!/storage/.htaccess
+*.csv
+
+# User uploads
+/uploads/*
+!/uploads/.gitkeep
+
+# Logs, backups, archives, and database dumps
+*.log
+error_log
+*.bak
+*.tmp
+*.swp
+*.zip
+*.tar
+*.gz
+*.sql.bak
+*_dump.sql
+
+# Dependencies (if added later)
+/vendor/
+composer.phar
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
